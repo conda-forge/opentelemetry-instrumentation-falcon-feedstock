@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-instrumentation-falcon" %}
-{% set version = "0.66b3" %}
+{% set version = "0.67b1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_instrumentation_falcon-{{ version }}.tar.gz
-  sha256: 2ce72e0e30e9b28f488e35979c8e8665c5cb03ba9ce6cddb643c957388db8af7
+  sha256: 1ff2f04ea47ef0d6c0a5100008dbbbc8aa51c243eb1a8bffda9b9bec28da9c64
 
 build:
   noarch: python
@@ -22,10 +22,10 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation-wsgi ==0.66b3
-    - opentelemetry-instrumentation ==0.66b3
-    - opentelemetry-semantic-conventions ==0.66b3
-    - opentelemetry-util-http ==0.66b3
+    - opentelemetry-instrumentation-wsgi ==0.67b1
+    - opentelemetry-instrumentation ==0.67b1
+    - opentelemetry-semantic-conventions ==0.67b1
+    - opentelemetry-util-http ==0.67b1
     - packaging >=20.0
     - falcon <5.0.0,>=1.4.1
 
